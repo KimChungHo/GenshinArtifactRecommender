@@ -1636,11 +1636,11 @@
       }
     },
     {
-      "value": "dreamsshatteredinshadow",
+      "value": "disenchantmentindeepshadow",
       "label": {
         "ko": "그림자 속 산산조각 난 꿈",
-        "en": "Dreams Shattered in Shadow",
-        "ja": "影の中で砕け散った夢"
+        "en": "Disenchantment in Deep Shadow",
+        "ja": "影に沈む幻"
       },
       "meta": {
         "rarity": [4, 5],
@@ -1695,6 +1695,28 @@
               "ko": "축성 비경: 솟구친 빙하",
               "en": "Ice Erosion",
               "ja": "氷蝕"
+            },
+            "nationKey": "snezhnaya"
+          }
+        ]
+      }
+    },
+    {
+      "value": "epochaladvent",
+      "label": {
+        "ko": "창세의 유물",
+        "en": "Epochal Advent",
+        "ja": "創始の遺物"
+      },
+      "meta": {
+        "rarity": [4, 5],
+        "sourceDetails": [
+          {
+            "kind": "domain",
+            "name": {
+              "ko": "축성 비경: 그림자에 잠식된 상처",
+              "en": "Shadow-Tarnished Scars",
+              "ja": "影蝕の傷跡"
             },
             "nationKey": "snezhnaya"
           }

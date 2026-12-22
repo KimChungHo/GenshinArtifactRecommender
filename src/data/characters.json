@@ -341,6 +341,26 @@
       "imageKey": "flins"
     },
     {
+      "id": "mitya",
+      "name": { "ko": "미탸", "en": "Mitya", "ja": "ミティヤ" },
+      "imageKey": "mitya"
+    },
+    {
+      "id": "valeriy",
+      "name": { "ko": "발레리", "en": "Valeriy", "ja": "バレリー" },
+      "imageKey": "valeriy"
+    },
+    {
+      "id": "danica_support",
+      "name": { "ko": "다니카 (서포터)", "en": "Danica (Support)", "ja": "ダニカ (サポーター)" },
+      "imageKey": "danica"
+    },
+    {
+      "id": "danica_dps",
+      "name": { "ko": "다니카 (딜러)", "en": "Danica (DPS)", "ja": "ダニカ (アタッカー)" },
+      "imageKey": "danica"
+    },
+    {
       "id": "kaeya",
       "name": { "ko": "케이아", "en": "Kaeya", "ja": "ガイア" },
       "imageKey": "kaeya"
@@ -439,6 +459,11 @@
       "id": "skirk",
       "name": { "ko": "스커크", "en": "Skirk", "ja": "スカーク" },
       "imageKey": "skirk"
+    },
+    {
+      "id": "anastasya",
+      "name": { "ko": "아나스타샤", "en": "Anastasya", "ja": "アナスターシャ" },
+      "imageKey": "anastasya"
     },
     {
       "id": "traveler_dendro_em",

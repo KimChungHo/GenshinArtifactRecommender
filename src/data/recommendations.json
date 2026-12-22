@@ -745,6 +745,45 @@
       "validSubStats": ["crit_rate", "crit_dmg", "atk_percent", "em", "er"]
     },
     {
+      "characterId": "mitya",
+      "artifactSets": [
+        "disenchantmentindeepshadow",
+        "heartofthefurnace",
+        "tenacityofthemillelith",
+        "gildeddreams",
+        "instructor"
+      ],
+      "mainStats": ["em", "crit_rate", "crit_dmg"],
+      "validSubStats": ["crit_rate", "crit_dmg", "em", "er"]
+    },
+    {
+      "characterId": "valeriy",
+      "artifactSets": [
+        "heartofthefurnace",
+        "noblesseoblige",
+        "instructor",
+        "adaycarvedfromrisingwinds"
+      ],
+      "mainStats": ["er", "atk_percent", "crit_rate"],
+      "validSubStats": ["er", "atk_percent", "crit_rate", "atk_flat"]
+    },
+    {
+      "characterId": "danica_support",
+      "artifactSets": [
+        "tenacityofthemillelith",
+        "heartofthefurnace",
+        "noblesseoblige"
+      ],
+      "mainStats": ["er", "atk_percent"],
+      "validSubStats": ["er", "atk_percent", "atk_flat", "crit_rate"]
+    },
+    {
+      "characterId": "danica_dps",
+      "artifactSets": ["disenchantmentindeepshadow"],
+      "mainStats": ["atk_percent", "crit_rate", "crit_dmg"],
+      "validSubStats": ["crit_rate", "crit_dmg", "atk_percent", "er", "em"]
+    },
+    {
       "characterId": "kaeya",
       "artifactSets": [
         "emblemofseveredfate",
@@ -962,6 +1001,19 @@
       ],
       "mainStats": ["atk_percent", "cryo", "crit_rate", "crit_dmg"],
       "validSubStats": ["atk_percent", "crit_rate", "crit_dmg"]
+    },
+    {
+      "characterId": "anastasya",
+      "artifactSets": [
+        "epochaladvent",
+        "disenchantmentindeepshadow",
+        "scarletproof",
+        "heartofthefurnace",
+        "noblesseoblige",
+        "tenacityofthemillelith"
+      ],
+      "mainStats": ["atk_percent", "er", "crit_dmg", "crit_rate"],
+      "validSubStats": ["crit_rate", "crit_dmg", "atk_percent", "er", "em"]
     },
     {
       "characterId": "traveler_dendro_em",
@@ -1575,14 +1627,14 @@
     },
     {
       "characterId": "sandrone",
-      "artifactSets": ["dreamsshatteredinshadow"],
+      "artifactSets": ["disenchantmentindeepshadow"],
       "mainStats": ["atk_percent", "crit_dmg", "crit_rate"],
       "validSubStats": ["atk_percent", "crit_dmg", "em", "crit_rate", "er"]
     },
     {
       "characterId": "odette",
       "artifactSets": [
-        "dreamsshatteredinshadow",
+        "disenchantmentindeepshadow",
         "heartofthefurnace",
         "tenacityofthemillelith"
       ],

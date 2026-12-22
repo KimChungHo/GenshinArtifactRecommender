@@ -602,9 +602,9 @@ const [selectedArtifactSetKeys, setSelectedArtifactSetKeys] = React.useState<Opt
 
           Issue: oksk0302@naver.com
           <br/>
-          Updated: 2026-09-26
+          Updated: 2026-12-22
           <br/>
-          Add Vesna, Vodyanitsa
+          Added Mitya, Valeriy, Anastasya, Danica
         </div>
 
         </div>
